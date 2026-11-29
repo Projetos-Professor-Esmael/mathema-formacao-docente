@@ -1,3 +1,5 @@
+Acesse aqui: https://projetos-professor-esmael.github.io/mathema-formacao-docente/
+
 # Mathema — Formação Continuada em Matemática
 
 Aplicação web estática, responsiva e compatível com GitHub Pages. Desenvolvida com HTML, CSS e JavaScript puro, sem etapa de build.
